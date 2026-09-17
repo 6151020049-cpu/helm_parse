@@ -779,7 +779,9 @@ dashboard:
   ##  - name: KIBANA_ELASTICSEARCH_URL
   ##    value: test
   ##
-  extraEnvVars: []
+  extraEnvVars:
+   - name: PARSE_DASHBOARD_TRUST_PROXY
+     value: "1"
   ## @param dashboard.extraEnvVarsCM Name of a ConfigMap containing extra environment variables
   ##
   extraEnvVarsCM: ""

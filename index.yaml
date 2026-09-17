@@ -14,7 +14,7 @@ entries:
       tanzuCategory: application
     apiVersion: v2
     appVersion: 8.2.3
-    created: "2026-09-11T17:15:29.005708855+07:00"
+    created: "2026-09-17T19:27:08.351115046+07:00"
     dependencies:
     - name: mongodb
       repository: oci://registry-1.docker.io/bitnamicharts
@@ -27,7 +27,7 @@ entries:
     description: Parse is a platform that enables users to add a scalable and powerful
       backend to launch a full-featured app for iOS, Android, JavaScript, Windows,
       Unity, and more.
-    digest: 38016e331080ca6050a9511cc9b0123f30c4769e1ac7a3f12f97db789fa79dba
+    digest: 82ea27d9e6c0fd736465e7d3af15b5c1743c2f4bb89694b77e477bd6a8190d3d
     home: https://bitnami.com
     icon: https://dyltqmyl993wv.cloudfront.net/assets/stacks/parse/img/parse-stack-220x234.png
     keywords:
@@ -47,4 +47,4 @@ entries:
     urls:
     - release/parse-25.1.16.tgz
     version: 25.1.16
-generated: "2026-09-11T17:15:28.991513172+07:00"
+generated: "2026-09-17T19:27:08.336587779+07:00"
